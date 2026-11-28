@@ -2,7 +2,7 @@
 #define MAX 5
 int main(){
     int ids[MAX];
-    char names[MAX][20];
+    char names[MAX][110];
     float prices[MAX];
     int  quantities[MAX];
     int count = 0;
