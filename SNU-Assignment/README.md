@@ -2,6 +2,22 @@
 
 This folder contains C assignment programs submitted for SNU.
 
+## Product Management System
+
+`Product_management_System.c` is a menu-driven product inventory program that:
+
+- adds products with an ID, name, price, and quantity;
+- searches for products by ID;
+- displays all products in a table; and
+- updates a product's quantity.
+
+### Compile and run
+
+```bash
+gcc "Product_management_System.c" -o product-management
+./product-management
+```
+
 ## Student Result Management System
 
 `Student Result management System.c` is a menu-driven program that:
