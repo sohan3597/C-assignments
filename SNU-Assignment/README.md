@@ -1,6 +1,6 @@
 # SNU Assignment
 
-This folder contains C assignment programs submitted for SNU.
+This folder contains C assignment programs submitted for Sreenidhi University. Where i Study.
 
 ## Product Management System
 
