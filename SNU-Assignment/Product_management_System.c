@@ -29,8 +29,7 @@ int main(){
                     printf("Enter Product ID: ");
                     scanf("%d", &ids[count]);
                     printf("Enter Product Name: ");
-                    scanf(" %[^
-]", names[count]);
+                    scanf(" %[^^n]", names[count]);
                     printf("Enter Product Price: ");
                     scanf("%f", &prices[count]);
                     printf("Enter Product Quantity: ");
